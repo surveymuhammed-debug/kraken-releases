@@ -1,4 +1,5 @@
 # Kraken-Setup.exe - the installer checks this first and switches to a newer one.
-version = 1.0.1
+version = 1.0.2
 file    = setup/Kraken-Setup.exe
-sha256  = 955cbdcf2f138036dae9fa0d27273841674ea1f880cb024ad51731a6dfa90f9d
+sha256  = 71ec753ccdfdd1de19f122e89511f7bbe7bb9236b50d70c964ff25ce405f8aa8
+signature = mxYy8N6ojWyDJaRm4RyDhG8NKcHFuUGFhTPy4hJleeWEScJZHndaRD1lyGqe8+9vUQHBLFmpKIaNFGB+BE6WaQ==
