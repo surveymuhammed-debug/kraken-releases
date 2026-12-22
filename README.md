@@ -8,7 +8,7 @@ The same link always gives the newest version - nothing to update by hand.
 
 Already installed? Kraken's own **Update** button keeps it current.
 
-Current version: 2.11.0 (installer 1.0.2)
+Current version: 2.12.0 (installer 1.0.2)
 Released 2026-12-19
 
 From 2.11.0 every release here is signed by the owner: Kraken and Kraken-Setup install nothing that is not.
